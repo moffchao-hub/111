@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>珠璣 | 華人文創精靈樹 - 一支筆，就能愉悅荒蕪的美好</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Noto Sans TC for better Chinese typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-stone-50 text-stone-800">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm z-50 border-b border-stone-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <div class="w-10 h-10 bg-amber-700 rounded-sm flex items-center justify-center text-white font-bold text-xl">
+                        珠
+                    </div>
+                    <div>
+                        <span class="font-bold text-xl tracking-wider text-stone-900 block">珠璣</span>
+                        <span class="text-xs text-stone-500 tracking-widest">華人文創精靈樹</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-stone-600 hover:text-amber-700 transition">關於社長</a>
+                    <a href="#services" class="text-stone-600 hover:text-amber-700 transition">服務項目</a>
+                    <a href="#experience" class="text-stone-600 hover:text-amber-700 transition">實戰領域</a>
+                    <a href="#contact" class="text-stone-600 hover:text-amber-700 transition">聯絡我們</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-stone-600 focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 text-stone-600 hover:bg-stone-50">關於社長</a>
+                <a href="#services" class="block px-3 py-2 text-stone-600 hover:bg-stone-50">服務項目</a>
+                <a href="#experience" class="block px-3 py-2 text-stone-600 hover:bg-stone-50">實戰領域</a>
+                <a href="#contact" class="block px-3 py-2 text-stone-600 hover:bg-stone-50">聯絡我們</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 lg:pt-48 lg:pb-32 bg-stone-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1455390582262-044cdead2708?q=80&w=2000&auto=format&fit=crop')] bg-cover bg-center mix-blend-overlay"></div>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <h2 class="text-amber-500 font-medium tracking-widest mb-4">Gemsmart Copywriting & Consulting</h2>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                    一支筆，<br />就能愉悅荒蕪的美好。
+                </h1>
+                <p class="text-lg md:text-xl text-stone-300 mb-10 leading-relaxed max-w-2xl">
+                    二十年以上實戰經驗，百萬文字淬鍊。我們提供精準的文字力與敏銳的商業思維，為您的品牌、企業與人生，寫下最具影響力的篇章。
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#services" class="bg-amber-700 hover:bg-amber-600 text-white px-8 py-4 rounded-sm font-medium transition text-center flex items-center justify-center gap-2">
+                        探索服務領域 <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#contact" class="border border-stone-500 hover:border-white text-white px-8 py-4 rounded-sm font-medium transition text-center">
+                        立即洽詢專案
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-12 items-center">
+                <div class="w-full lg:w-1/2">
+                    <div class="relative">
+                        <div class="aspect-[4/3] bg-stone-200 rounded-sm overflow-hidden">
+                            <img 
+                                src="https://images.unsplash.com/photo-1516383740770-fbcc5ccbece0?q=80&w=1000&auto=format&fit=crop" 
+                                alt="專業文字工作環境" 
+                                class="w-full h-full object-cover"
+                            />
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 bg-white p-6 shadow-xl rounded-sm max-w-xs border border-stone-100 hidden sm:block">
+                            <div class="flex items-center gap-3 mb-2">
+                                <img src="https://static.wixstatic.com/media/954425_f4677e8bb3a1461fb50cb63977814952~mv2.png/v1/fill/w_50,h_45,al_c,lg_1,q_85,enc_avif,quality_auto/top%20pro.png" alt="PRO 360" class="h-10 object-contain" />
+                                <div>
+                                    <div class="text-sm font-bold text-stone-900">PRO 360</div>
+                                    <div class="text-xs text-stone-500">官方認證專家</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2 mt-8 lg:mt-0">
+                    <div class="inline-block px-3 py-1 bg-amber-100 text-amber-800 text-sm font-medium rounded-full mb-4">
+                        百萬文字寫作者
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-stone-900 mb-6">社長 Chang</h2>
+                    <p class="text-stone-600 mb-6 leading-relaxed text-lg">
+                        擁有品牌文字、連鎖加盟、企業管理及海外項目等<strong class="text-stone-900 font-bold">二十年以上深厚經驗</strong>。具備長、中、短篇採訪專文與書籍撰寫能力，同時也是專業小說家、散文及新古詩與國台語歌詞創作者。
+                    </p>
+                    <p class="text-stone-600 mb-8 leading-relaxed">
+                        擅長品牌文案規劃、營運企劃制定、中小企業體質診斷、書籍專刊撰寫以及商業策略諮詢。無論是專案報告或是學術寫作協作，皆能以最精準的文字，為您的事業賦能。
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-center gap-2 text-stone-700 font-medium">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-600"></i> 企業管理經驗
+                        </div>
+                        <div class="flex items-center gap-2 text-stone-700 font-medium">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-600"></i> 連鎖加盟顧問
+                        </div>
+                        <div class="flex items-center gap-2 text-stone-700 font-medium">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-600"></i> 書籍與專刊撰寫
+                        </div>
+                        <div class="flex items-center gap-2 text-stone-700 font-medium">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-amber-600"></i> 品牌營運企劃
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-stone-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-stone-900 mb-4">專業服務範疇</h2>
+                <p class="text-lg text-stone-600 max-w-2xl mx-auto">
+                    從文字創作到商業企劃，我們提供全方位的解決方案，助您精準傳遞價值。
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-sm shadow-sm hover:shadow-md transition border border-stone-200 group">
+                    <div class="mb-6 p-4 bg-stone-50 rounded-full inline-block group-hover:bg-amber-50 transition">
+                        <i data-lucide="book-open" class="w-8 h-8 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-3">品牌與故事文案</h3>
+                    <p class="text-stone-600 mb-6 text-sm leading-relaxed min-h-[60px]">
+                        為您的品牌注入靈魂，讓想告訴別人的事，變成動人的篇章。
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 品牌故事 & 企業簡介
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 商品、設計與建商文案
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 新聞稿件撰寫
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 品牌命名設計
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-sm shadow-sm hover:shadow-md transition border border-stone-200 group">
+                    <div class="mb-6 p-4 bg-stone-50 rounded-full inline-block group-hover:bg-amber-50 transition">
+                        <i data-lucide="trending-up" class="w-8 h-8 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-3">營運企劃與專案</h3>
+                    <p class="text-stone-600 mb-6 text-sm leading-relaxed min-h-[60px]">
+                        有關於品牌發展與事業擴張，為您擘劃清晰的藍圖。
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 募資與增資計畫案
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 企業營運企劃案
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 商業合作項目案
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 新創事業發展協助
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-sm shadow-sm hover:shadow-md transition border border-stone-200 group">
+                    <div class="mb-6 p-4 bg-stone-50 rounded-full inline-block group-hover:bg-amber-50 transition">
+                        <i data-lucide="pen-tool" class="w-8 h-8 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-3">專業代筆與創作</h3>
+                    <p class="text-stone-600 mb-6 text-sm leading-relaxed min-h-[60px]">
+                        專業出品，精準傳達。涵蓋學術、文學與個人職涯展現。
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 專案報告 & 個人履歷
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 學術寫作論述協作
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 代筆寫書 & 雜誌專稿
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 國台語詞曲創作
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-sm shadow-sm hover:shadow-md transition border border-stone-200 group">
+                    <div class="mb-6 p-4 bg-stone-50 rounded-full inline-block group-hover:bg-amber-50 transition">
+                        <i data-lucide="lightbulb" class="w-8 h-8 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-stone-900 mb-3">企業轉型與顧問</h3>
+                    <p class="text-stone-600 mb-6 text-sm leading-relaxed min-h-[60px]">
+                        有關新創、轉型與組織強化的專業諮詢服務。
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 合約協助 & 股權設計
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 連鎖創業與加盟諮詢
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 中小企業營運診斷
+                        </li>
+                        <li class="flex items-start gap-2 text-stone-700 text-sm">
+                            <span class="text-amber-600 mt-0.5">•</span> 企業內部訓練合作
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-center text-sm text-stone-500 mt-12">
+                * 備註：政府專案目前暫無提供服務。所有提供之文字皆為原創交付，受監測機制保護，拒絕抄襲。
+            </p>
+        </div>
+    </section>
+
+    <!-- Industries / Experience -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="w-full md:w-1/3">
+                    <h2 class="text-3xl md:text-4xl font-bold text-stone-900 mb-6">跨域實戰領域</h2>
+                    <p class="text-stone-600 mb-8 leading-relaxed">
+                        我們的文字與企劃力不侷限於單一產業。透過深度的採訪與產業理解，為各種截然不同的領域量身打造專屬內容與商業策略。
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-stone-100 text-stone-700 rounded-full text-sm font-medium border border-stone-200">農產貿易商</span>
+                        <span class="px-4 py-2 bg-stone-100 text-stone-700 rounded-full text-sm font-medium border border-stone-200">室內設計/建築</span>
+                        <span class="px-4 py-2 bg-stone-100 text-stone-700 rounded-full text-sm font-medium border border-stone-200">美容美髮沙龍 (Hair Artist)</span>
+                        <span class="px-4 py-2 bg-stone-100 text-stone-700 rounded-full text-sm font-medium border border-stone-200">連鎖餐飲/青茶鋪</span>
+                        <span class="px-4 py-2 bg-stone-100 text-stone-700 rounded-full text-sm font-medium border border-stone-200">學術與個人品牌</span>
+                    </div>
+                </div>
+                <div class="w-full md:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop" alt="室內設計" class="rounded-sm w-full h-48 object-cover shadow-sm" />
+                    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=800&auto=format&fit=crop" alt="美容美髮" class="rounded-sm w-full h-48 object-cover shadow-sm sm:mt-8" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-stone-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8">您的觀點，是我們進步的原動力</h2>
+            <p class="text-stone-400 mb-12 text-lg">準備好展開下一個精采專案了嗎？歡迎隨時與我們聯繫討論。</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="flex flex-col items-center p-6 bg-stone-800 rounded-sm">
+                    <i data-lucide="phone" class="w-8 h-8 text-amber-500 mb-4"></i>
+                    <div class="text-stone-400 text-sm mb-1">聯絡電話</div>
+                    <div class="font-medium text-lg">0935-355-661</div>
+                </div>
+                <div class="flex flex-col items-center p-6 bg-stone-800 rounded-sm">
+                    <i data-lucide="mail" class="w-8 h-8 text-amber-500 mb-4"></i>
+                    <div class="text-stone-400 text-sm mb-1">電子郵件</div>
+                    <a href="mailto:chaotongchang@gmail.com" class="font-medium hover:text-amber-400 transition">chaotongchang@gmail.com</a>
+                </div>
+                <div class="flex flex-col items-center p-6 bg-stone-800 rounded-sm">
+                    <i data-lucide="map-pin" class="w-8 h-8 text-amber-500 mb-4"></i>
+                    <div class="text-stone-400 text-sm mb-1">公司地址</div>
+                    <div class="font-medium">新北市新莊區中正路<br/>558-5號3F之3</div>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <a href="https://line.me/ti/p/LhjfuJLAnI" target="_blank" rel="noreferrer" class="bg-[#00B900] text-white px-8 py-3 rounded-sm font-medium hover:bg-opacity-90 transition flex items-center justify-center gap-2">
+                    LINE 線上諮詢
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100057526926617" target="_blank" rel="noreferrer" class="bg-[#1877F2] text-white px-8 py-3 rounded-sm font-medium hover:bg-opacity-90 transition flex items-center justify-center gap-2">
+                    Facebook 粉專
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-950 text-stone-500 py-8 text-center text-sm border-t border-stone-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="mb-2">© <span id="current-year"></span> 珠璣 華人文創精靈樹. All Rights Reserved.</p>
+            <p class="text-xs max-w-3xl mx-auto text-stone-600 leading-relaxed">
+                版權聲明：本網站部分圖檔為襯托文字意境之用，禁止將圖片合成結果直接做商業用途。所提供之文案均為原著作，請勿抄襲，違者必究。
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuLinks = mobileMenu.querySelectorAll('a');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
